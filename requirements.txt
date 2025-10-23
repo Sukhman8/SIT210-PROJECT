@@ -1,0 +1,6 @@
+flask
+paho-mqtt
+plotly
+pandas
+scikit-learn
+requests
